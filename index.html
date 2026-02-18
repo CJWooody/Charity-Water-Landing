@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>charity: water — Campus Action</title>
+  <meta name="description" content="Join campus students to tackle the global water crisis — donate, volunteer, host an event." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <img src="img/logo.png" alt="charity: water logo" class="logo" />
+      </a>
+      <nav class="nav" id="mainNav" aria-label="Main navigation">
+        <a href="#why">Why Water</a>
+        <a href="#impact">Impact</a>
+        <a href="#get-involved">Get Involved</a>
+        <a href="#signup" class="btn btn-ghost">Campus Ambassador</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home" style="background-image: url('img/hero.jpg')">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Students powering clean water projects.</h1>
+        <p class="hero-sub">Join your campus community to fund sustainable water for communities around the world.</p>
+        <div class="hero-ctas">
+          <a href="#get-involved" class="btn btn-primary">Get Involved</a>
+          <a href="#donate" class="btn btn-secondary">Donate</a>
+        </div>
+        <p class="micro-cta">New here? <a href="#why">Learn how small actions create lasting impact →</a></p>
+      </div>
+    </section>
+
+    <!-- Why water -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="split">
+          <div class="split-img" aria-hidden="true" style="background-image: url('img/story1.jpg')"></div>
+          <div class="split-content">
+            <h2>Why water matters</h2>
+            <p>Imagine school without clean water, or a campus without a place to refuel. Clean water transforms health, education, and economic opportunity — and students are uniquely positioned to create momentum.</p>
+            <ul class="bullets">
+              <li><strong>Health:</strong> Clean water prevents waterborne disease.</li>
+              <li><strong>Education:</strong> Kids stay in school when water’s close.</li>
+              <li><strong>Community:</strong> Locally-led projects that last.</li>
+            </ul>
+            <a class="btn btn-outline" href="#get-involved">How students help</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section class="section impact" id="impact" aria-labelledby="impact-heading">
+      <div class="container text-center">
+        <h2 id="impact-heading">Our campus impact so far</h2>
+        <p class="lead">Student fundraisers, campus events, and monthly donors drive sustainable results.</p>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-number" data-target="128">0</div>
+            <div class="stat-label">Projects funded</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="25">0</div>
+            <div class="stat-label">Campuses active</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="8500">0</div>
+            <div class="stat-label">People served</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student story -->
+    <section class="section story" id="story">
+      <div class="container split reverse">
+        <div class="split-content">
+          <h2>Student story: Campus to community</h2>
+          <p>When students at State U ran a week-long fundraiser, they raised enough for two wells and trained locals to maintain them. The result: reliable water and renewed school attendance.</p>
+          <a href="#get-involved" class="btn btn-primary">Start a campus fundraiser</a>
+        </div>
+        <div class="split-img" aria-hidden="true" style="background-image: url('img/student1.jpg')"></div>
+      </div>
+    </section>
+
+    <!-- CTA / get involved -->
+    <section class="section cta" id="get-involved">
+      <div class="container cta-inner">
+        <h2>Ready to act?</h2>
+        <p class="lead">Sign up to become a Campus Ambassador, host an event, or start a fundraiser. Small actions add up fast.</p>
+
+        <div class="cta-grid">
+          <div class="card">
+            <h3>Host an Event</h3>
+            <p>Film screenings, benefit concerts, or awareness tables—plan an event that fits your campus vibe.</p>
+            <a href="#signup" class="btn btn-outline">Plan an event</a>
+          </div>
+
+          <div class="card">
+            <h3>Start fundraising</h3>
+            <p>Create a peer fundraiser—collect donations and tell the story of your impact.</p>
+            <a href="#donate" class="btn btn-outline">Start fundraising</a>
+          </div>
+
+          <div class="card">
+            <h3>Monthly giving</h3>
+            <p>Small monthly gifts power long-term maintenance and sustainability.</p>
+            <a href="#donate" class="btn btn-outline">Give monthly</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup form -->
+    <section class="section signup" id="signup" aria-labelledby="signup-heading">
+      <div class="container">
+        <h2 id="signup-heading">Become a Campus Ambassador</h2>
+        <p class="lead">Lead on your campus — we'll support you with materials, coaching, and project matching.</p>
+
+        <form id="ambassadorForm" class="form-grid" novalidate>
+          <label>
+            <span>Full name</span>
+            <input type="text" name="name" id="name" required />
+          </label>
+
+          <label>
+            <span>University</span>
+            <input type="text" name="university" id="university" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" id="email" required />
+          </label>
+
+          <label>
+            <span>Tell us your idea (optional)</span>
+            <textarea name="idea" id="idea" rows="4" placeholder="Concert, film night, student challenge..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Apply</button>
+            <div id="formMsg" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <img src="img/logo.png" alt="charity: water logo" class="logo footer-logo" />
+          <p>© <span id="year"></span> charity: water — Campus Action</p>
+        </div>
+
+        <div class="footer-right">
+          <nav aria-label="Footer">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <a href="#">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
